@@ -1,0 +1,258 @@
+src/v1_autopar.c:20:23: optimized: Guard hoisted
+src/v1_autopar.c:20:23: missed: couldn't vectorize loop
+src/v1_autopar.c:20:23: missed: not vectorized: multiple nested loops.
+src/v1_autopar.c:21:27: missed: couldn't vectorize loop
+src/v1_autopar.c:21:27: missed: not vectorized: multiple nested loops.
+src/v1_autopar.c:23:34: missed: couldn't vectorize loop
+src/v1_autopar.c:25:35: missed: not vectorized: complicated access pattern.
+src/v1_autopar.c:24:38: missed: couldn't vectorize loop
+src/v1_autopar.c:26:27: missed: not vectorized: no vectype for stmt: _91 = *_90;
+ scalar_type: const float
+/usr/include/stdlib.h:483:16: missed: statement clobbers memory: _48 = strtol (_3, 0B, 10);
+src/v1_autopar.c:40:22: missed: statement clobbers memory: _5 = strcmp (_4, "box");
+src/v1_autopar.c:41:21: missed: statement clobbers memory: img = load_pgm (_7);
+src/v1_autopar.c:42:56: missed: statement clobbers memory: _13 = malloc (_12);
+src/v1_autopar.c:43:16: missed: statement clobbers memory: K_39 = build_kernel (_49, kt_32);
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:10: missed: statement clobbers memory: __builtin_memcpy (_20, _19, _18);
+src/v1_autopar.c:13:5: missed: statement clobbers memory: clock_gettime (1, &ts);
+src/v1_autopar.c:13:5: missed: statement clobbers memory: clock_gettime (1, &ts);
+src/v1_autopar.c:50:5: missed: statement clobbers memory: save_pgm (_25, &out);
+/usr/include/x86_64-linux-gnu/bits/stdio2.h:86:10: missed: statement clobbers memory: __printf_chk (2, "V1_AUTOPAR_NORESTRICT,%.6f\n", _26);
+src/v1_autopar.c:56:5: missed: statement clobbers memory: free (K_39);
+src/v1_autopar.c:57:5: missed: statement clobbers memory: free_image (&img);
+src/v1_autopar.c:58:5: missed: statement clobbers memory: free_image (&out);
+/usr/include/x86_64-linux-gnu/bits/stdio2.h:79:10: missed: statement clobbers memory: __fprintf_chk (stderr.0_2, 2, "Usage: %s <in.pgm> <out.pgm> <ksize> <gauss|box>\n", _1);
+src/v1_autopar.c:42:15: optimized: basic block part vectorized using 16 byte vectors
+src/common.c:22:11: missed: couldn't vectorize loop
+src/common.c:22:11: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src/common.c:8:43: missed: couldn't vectorize loop
+src/common.c:8:43: missed: not vectorized: number of iterations cannot be computed.
+src/common.c:6:17: missed: couldn't vectorize loop
+src/common.c:6:17: missed: not vectorized: multiple exits.
+src/common.c:22:11: missed: couldn't vectorize loop
+src/common.c:22:11: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src/common.c:8:43: missed: couldn't vectorize loop
+src/common.c:8:43: missed: not vectorized: number of iterations cannot be computed.
+src/common.c:6:17: missed: couldn't vectorize loop
+src/common.c:6:17: missed: not vectorized: multiple exits.
+src/common.c:22:11: missed: couldn't vectorize loop
+src/common.c:22:11: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src/common.c:8:43: missed: couldn't vectorize loop
+src/common.c:8:43: missed: not vectorized: number of iterations cannot be computed.
+src/common.c:6:17: missed: couldn't vectorize loop
+src/common.c:6:17: missed: not vectorized: multiple exits.
+src/common.c:22:11: missed: couldn't vectorize loop
+src/common.c:22:11: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src/common.c:8:43: missed: couldn't vectorize loop
+src/common.c:8:43: missed: not vectorized: number of iterations cannot be computed.
+src/common.c:6:17: missed: couldn't vectorize loop
+src/common.c:6:17: missed: not vectorized: multiple exits.
+src/common.c:24:16: missed: statement clobbers memory: fp_20 = fopen (path_18(D), "rb");
+src/common.c:6:17: missed: statement clobbers memory: c_68 = fgetc (fp_20);
+src/common.c:12:13: missed: statement clobbers memory: ungetc (c_25, fp_20);
+src/common.c:8:25: missed: statement clobbers memory: c_66 = fgetc (fp_20);
+src/common.c:16:9: missed: statement clobbers memory: _69 = fscanf (fp_20, "%255s", &tok);
+src/common.c:30:46: missed: statement clobbers memory: _2 = strcmp (&tok, "P5");
+src/common.c:6:17: missed: statement clobbers memory: c_73 = fgetc (fp_20);
+src/common.c:12:13: missed: statement clobbers memory: ungetc (c_106, fp_20);
+src/common.c:8:25: missed: statement clobbers memory: c_71 = fgetc (fp_20);
+src/common.c:16:9: missed: statement clobbers memory: _74 = fscanf (fp_20, "%255s", &tok);
+/usr/include/stdlib.h:483:16: missed: statement clobbers memory: _42 = strtol (&tok, 0B, 10);
+src/common.c:6:17: missed: statement clobbers memory: c_78 = fgetc (fp_20);
+src/common.c:12:13: missed: statement clobbers memory: ungetc (c_116, fp_20);
+src/common.c:8:25: missed: statement clobbers memory: c_76 = fgetc (fp_20);
+src/common.c:16:9: missed: statement clobbers memory: _79 = fscanf (fp_20, "%255s", &tok);
+/usr/include/stdlib.h:483:16: missed: statement clobbers memory: _44 = strtol (&tok, 0B, 10);
+src/common.c:6:17: missed: statement clobbers memory: c_83 = fgetc (fp_20);
+src/common.c:12:13: missed: statement clobbers memory: ungetc (c_72, fp_20);
+src/common.c:8:25: missed: statement clobbers memory: c_81 = fgetc (fp_20);
+src/common.c:16:9: missed: statement clobbers memory: _84 = fscanf (fp_20, "%255s", &tok);
+src/common.c:35:44: missed: statement clobbers memory: exit (1);
+/usr/include/stdlib.h:483:16: missed: statement clobbers memory: _46 = strtol (&tok, 0B, 10);
+src/common.c:41:5: missed: statement clobbers memory: fgetc (fp_20);
+src/common.c:48:27: missed: statement clobbers memory: _16 = malloc (_15);
+/usr/include/x86_64-linux-gnu/bits/stdio2.h:212:12: missed: statement clobbers memory: _52 = __fread_alias (_16, 1, _15, fp_20);
+src/common.c:58:5: missed: statement clobbers memory: fclose (fp_20);
+src/common.c:55:9: missed: statement clobbers memory: perror ("fread PGM pixels");
+src/common.c:56:9: missed: statement clobbers memory: exit (1);
+src/common.c:50:9: missed: statement clobbers memory: perror ("malloc image");
+src/common.c:51:9: missed: statement clobbers memory: exit (1);
+/usr/include/x86_64-linux-gnu/bits/stdio2.h:79:10: missed: statement clobbers memory: __fprintf_chk (stderr.2_12, 2, "Invalid PGM header in %s\n", path_18(D));
+src/common.c:44:9: missed: statement clobbers memory: exit (1);
+/usr/include/x86_64-linux-gnu/bits/stdio2.h:79:10: missed: statement clobbers memory: __fprintf_chk (stderr.0_3, 2, "Unsupported PGM format in %s (expected P5)\n", path_18(D));
+src/common.c:32:9: missed: statement clobbers memory: exit (1);
+src/common.c:26:9: missed: statement clobbers memory: perror ("fopen input PGM");
+src/common.c:27:9: missed: statement clobbers memory: exit (1);
+src/common.c:59:12: missed: not vectorized: vectorization is not profitable.
+src/common.c:59:12: missed: not vectorized: vectorization is not profitable.
+src/common.c:59:12: missed: not vectorized: vectorization is not profitable.
+src/common.c:62:16: missed: statement clobbers memory: fp_14 = fopen (path_12(D), "wb");
+/usr/include/x86_64-linux-gnu/bits/stdio2.h:79:10: missed: statement clobbers memory: __fprintf_chk (fp_14, 2, "P5\n%d %d\n255\n", _2, _1);
+src/common.c:69:9: missed: statement clobbers memory: _8 = fwrite (_7, 1, n_16, fp_14);
+src/common.c:74:5: missed: statement clobbers memory: fclose (fp_14);
+src/common.c:70:9: missed: statement clobbers memory: perror ("fwrite PGM pixels");
+src/common.c:71:9: missed: statement clobbers memory: fclose (fp_14);
+src/common.c:64:9: missed: statement clobbers memory: perror ("fopen output PGM");
+src/common.c:78:5: missed: statement clobbers memory: free (_1);
+src/common.c:80:16: optimized: basic block part vectorized using 16 byte vectors
+src/common.c:94:30: optimized: unswitching outer loop 1 on ‘if’ with condition: type_51(D) == 0
+src/common.c:103:23: optimized: parallelizing inner loop 2
+src/common.c:103:23: optimized: loop vectorized using 16 byte vectors
+src/common.c:93:26: missed: couldn't vectorize loop
+src/common.c:99:44: missed: failed: evolution of base is not affine.
+src/common.c:94:30: missed: couldn't vectorize loop
+src/common.c:99:44: missed: not vectorized: no vectype for stmt: *_59 = 1.0e+0;
+ scalar_type: float
+src/common.c:93:26: missed: couldn't vectorize loop
+src/common.c:97:23: missed: statement clobbers memory: val_53 = exp (_12);
+src/common.c:94:30: missed: couldn't vectorize loop
+src/common.c:97:23: missed: statement clobbers memory: val_53 = exp (_12);
+src/common.c:103:23: optimized: loop with 2 iterations completely unrolled (header execution count 1595134)
+src/common.c:85:25: missed: statement clobbers memory: K_44 = malloc (_4);
+src/common.c:97:23: missed: statement clobbers memory: val_53 = exp (_12);
+src/common.c:83:8: missed: statement clobbers memory: __builtin_GOMP_parallel (build_kernel._loopfn.0, &.paral_data_store.35, 4, 0);
+src/common.c:87:9: missed: statement clobbers memory: perror ("malloc kernel");
+src/common.c:88:9: missed: statement clobbers memory: exit (1);
+src/common.c:112:26: optimized: loop vectorized using 16 byte vectors
+src/common.c:112:26: optimized: loop with 14 iterations completely unrolled (header execution count 19408839)
+src/common.c:104:33: optimized: loop vectorized using 16 byte vectors
+src/common.c:103:23: optimized: loop with 2 iterations completely unrolled (header execution count 8055211)
+src/v1_autopar.c:20:23: optimized: Guard hoisted
+src/v1_autopar.c:20:23: optimized: parallelizing outer loop 1
+src/v1_autopar.c:20:23: missed: couldn't vectorize loop
+src/v1_autopar.c:20:23: missed: not vectorized: multiple nested loops.
+src/v1_autopar.c:21:27: missed: couldn't vectorize loop
+src/v1_autopar.c:21:27: missed: not vectorized: multiple nested loops.
+src/v1_autopar.c:23:34: missed: couldn't vectorize loop
+src/v1_autopar.c:25:35: missed: not vectorized: complicated access pattern.
+src/v1_autopar.c:24:38: missed: couldn't vectorize loop
+src/v1_autopar.c:26:27: missed: not vectorized: no vectype for stmt: _171 = *_172;
+ scalar_type: const float
+src/v1_autopar.c:21:27: missed: couldn't vectorize loop
+src/v1_autopar.c:21:27: missed: not vectorized: multiple nested loops.
+src/v1_autopar.c:23:34: missed: couldn't vectorize loop
+src/v1_autopar.c:25:35: missed: not vectorized: complicated access pattern.
+src/v1_autopar.c:24:38: missed: couldn't vectorize loop
+src/v1_autopar.c:26:27: missed: not vectorized: no vectype for stmt: _110 = *_111;
+ scalar_type: const float
+/usr/include/stdlib.h:483:16: missed: statement clobbers memory: _48 = strtol (_3, 0B, 10);
+src/v1_autopar.c:40:22: missed: statement clobbers memory: _5 = strcmp (_4, "box");
+src/v1_autopar.c:41:21: missed: statement clobbers memory: img = load_pgm (_7);
+src/v1_autopar.c:42:56: missed: statement clobbers memory: _13 = malloc (_12);
+src/v1_autopar.c:43:16: missed: statement clobbers memory: K_39 = build_kernel (_49, kt_32);
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:10: missed: statement clobbers memory: __builtin_memcpy (_20, _19, _18);
+src/v1_autopar.c:13:5: missed: statement clobbers memory: clock_gettime (1, &ts);
+src/v1_autopar.c:34:5: missed: statement clobbers memory: __builtin_GOMP_parallel (main._loopfn.0, &.paral_data_store.22, 4, 0);
+src/v1_autopar.c:13:5: missed: statement clobbers memory: clock_gettime (1, &ts);
+src/v1_autopar.c:50:5: missed: statement clobbers memory: save_pgm (_25, &out);
+/usr/include/x86_64-linux-gnu/bits/stdio2.h:86:10: missed: statement clobbers memory: __printf_chk (2, "V1_AUTOPAR_RESTRICT,%.6f\n", _26);
+src/v1_autopar.c:56:5: missed: statement clobbers memory: free (K_39);
+src/v1_autopar.c:57:5: missed: statement clobbers memory: free_image (&img);
+src/v1_autopar.c:58:5: missed: statement clobbers memory: free_image (&out);
+/usr/include/x86_64-linux-gnu/bits/stdio2.h:79:10: missed: statement clobbers memory: __fprintf_chk (stderr.0_2, 2, "Usage: %s <in.pgm> <out.pgm> <ksize> <gauss|box>\n", _1);
+src/v1_autopar.c:34:5: optimized: basic block part vectorized using 16 byte vectors
+src/v1_autopar.c:34:5: optimized: basic block part vectorized using 16 byte vectors
+src/v1_autopar.c:34:5: optimized: basic block part vectorized using 16 byte vectors
+src/v1_autopar.c:29:19: missed: couldn't vectorize loop
+src/v1_autopar.c:29:19: missed: not vectorized: multiple nested loops.
+src/v1_autopar.c:21:27: missed: couldn't vectorize loop
+src/v1_autopar.c:21:27: missed: not vectorized: multiple nested loops.
+src/v1_autopar.c:23:34: missed: couldn't vectorize loop
+src/v1_autopar.c:25:35: missed: not vectorized: complicated access pattern.
+src/v1_autopar.c:24:38: missed: couldn't vectorize loop
+src/v1_autopar.c:26:27: missed: not vectorized: no vectype for stmt: _55 = *_54;
+ scalar_type: const float
+src/common.c:22:11: missed: couldn't vectorize loop
+src/common.c:22:11: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src/common.c:8:43: missed: couldn't vectorize loop
+src/common.c:8:43: missed: not vectorized: number of iterations cannot be computed.
+src/common.c:6:17: missed: couldn't vectorize loop
+src/common.c:6:17: missed: not vectorized: multiple exits.
+src/common.c:22:11: missed: couldn't vectorize loop
+src/common.c:22:11: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src/common.c:8:43: missed: couldn't vectorize loop
+src/common.c:8:43: missed: not vectorized: number of iterations cannot be computed.
+src/common.c:6:17: missed: couldn't vectorize loop
+src/common.c:6:17: missed: not vectorized: multiple exits.
+src/common.c:22:11: missed: couldn't vectorize loop
+src/common.c:22:11: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src/common.c:8:43: missed: couldn't vectorize loop
+src/common.c:8:43: missed: not vectorized: number of iterations cannot be computed.
+src/common.c:6:17: missed: couldn't vectorize loop
+src/common.c:6:17: missed: not vectorized: multiple exits.
+src/common.c:22:11: missed: couldn't vectorize loop
+src/common.c:22:11: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src/common.c:8:43: missed: couldn't vectorize loop
+src/common.c:8:43: missed: not vectorized: number of iterations cannot be computed.
+src/common.c:6:17: missed: couldn't vectorize loop
+src/common.c:6:17: missed: not vectorized: multiple exits.
+src/common.c:24:16: missed: statement clobbers memory: fp_20 = fopen (path_18(D), "rb");
+src/common.c:6:17: missed: statement clobbers memory: c_68 = fgetc (fp_20);
+src/common.c:12:13: missed: statement clobbers memory: ungetc (c_25, fp_20);
+src/common.c:8:25: missed: statement clobbers memory: c_66 = fgetc (fp_20);
+src/common.c:16:9: missed: statement clobbers memory: _69 = fscanf (fp_20, "%255s", &tok);
+src/common.c:30:46: missed: statement clobbers memory: _2 = strcmp (&tok, "P5");
+src/common.c:6:17: missed: statement clobbers memory: c_73 = fgetc (fp_20);
+src/common.c:12:13: missed: statement clobbers memory: ungetc (c_106, fp_20);
+src/common.c:8:25: missed: statement clobbers memory: c_71 = fgetc (fp_20);
+src/common.c:16:9: missed: statement clobbers memory: _74 = fscanf (fp_20, "%255s", &tok);
+/usr/include/stdlib.h:483:16: missed: statement clobbers memory: _42 = strtol (&tok, 0B, 10);
+src/common.c:6:17: missed: statement clobbers memory: c_78 = fgetc (fp_20);
+src/common.c:12:13: missed: statement clobbers memory: ungetc (c_116, fp_20);
+src/common.c:8:25: missed: statement clobbers memory: c_76 = fgetc (fp_20);
+src/common.c:16:9: missed: statement clobbers memory: _79 = fscanf (fp_20, "%255s", &tok);
+/usr/include/stdlib.h:483:16: missed: statement clobbers memory: _44 = strtol (&tok, 0B, 10);
+src/common.c:6:17: missed: statement clobbers memory: c_83 = fgetc (fp_20);
+src/common.c:12:13: missed: statement clobbers memory: ungetc (c_72, fp_20);
+src/common.c:8:25: missed: statement clobbers memory: c_81 = fgetc (fp_20);
+src/common.c:16:9: missed: statement clobbers memory: _84 = fscanf (fp_20, "%255s", &tok);
+src/common.c:35:44: missed: statement clobbers memory: exit (1);
+/usr/include/stdlib.h:483:16: missed: statement clobbers memory: _46 = strtol (&tok, 0B, 10);
+src/common.c:41:5: missed: statement clobbers memory: fgetc (fp_20);
+src/common.c:48:27: missed: statement clobbers memory: _16 = malloc (_15);
+/usr/include/x86_64-linux-gnu/bits/stdio2.h:212:12: missed: statement clobbers memory: _52 = __fread_alias (_16, 1, _15, fp_20);
+src/common.c:58:5: missed: statement clobbers memory: fclose (fp_20);
+src/common.c:55:9: missed: statement clobbers memory: perror ("fread PGM pixels");
+src/common.c:56:9: missed: statement clobbers memory: exit (1);
+src/common.c:50:9: missed: statement clobbers memory: perror ("malloc image");
+src/common.c:51:9: missed: statement clobbers memory: exit (1);
+/usr/include/x86_64-linux-gnu/bits/stdio2.h:79:10: missed: statement clobbers memory: __fprintf_chk (stderr.2_12, 2, "Invalid PGM header in %s\n", path_18(D));
+src/common.c:44:9: missed: statement clobbers memory: exit (1);
+/usr/include/x86_64-linux-gnu/bits/stdio2.h:79:10: missed: statement clobbers memory: __fprintf_chk (stderr.0_3, 2, "Unsupported PGM format in %s (expected P5)\n", path_18(D));
+src/common.c:32:9: missed: statement clobbers memory: exit (1);
+src/common.c:26:9: missed: statement clobbers memory: perror ("fopen input PGM");
+src/common.c:27:9: missed: statement clobbers memory: exit (1);
+src/common.c:59:12: missed: not vectorized: vectorization is not profitable.
+src/common.c:59:12: missed: not vectorized: vectorization is not profitable.
+src/common.c:59:12: missed: not vectorized: vectorization is not profitable.
+src/common.c:62:16: missed: statement clobbers memory: fp_14 = fopen (path_12(D), "wb");
+/usr/include/x86_64-linux-gnu/bits/stdio2.h:79:10: missed: statement clobbers memory: __fprintf_chk (fp_14, 2, "P5\n%d %d\n255\n", _2, _1);
+src/common.c:69:9: missed: statement clobbers memory: _8 = fwrite (_7, 1, n_16, fp_14);
+src/common.c:74:5: missed: statement clobbers memory: fclose (fp_14);
+src/common.c:70:9: missed: statement clobbers memory: perror ("fwrite PGM pixels");
+src/common.c:71:9: missed: statement clobbers memory: fclose (fp_14);
+src/common.c:64:9: missed: statement clobbers memory: perror ("fopen output PGM");
+src/common.c:78:5: missed: statement clobbers memory: free (_1);
+src/common.c:80:16: optimized: basic block part vectorized using 16 byte vectors
+src/common.c:94:30: optimized: unswitching outer loop 1 on ‘if’ with condition: type_51(D) == 0
+src/common.c:103:23: optimized: parallelizing inner loop 2
+src/common.c:103:23: optimized: loop vectorized using 16 byte vectors
+src/common.c:93:26: missed: couldn't vectorize loop
+src/common.c:99:44: missed: failed: evolution of base is not affine.
+src/common.c:94:30: missed: couldn't vectorize loop
+src/common.c:99:44: missed: not vectorized: no vectype for stmt: *_59 = 1.0e+0;
+ scalar_type: float
+src/common.c:93:26: missed: couldn't vectorize loop
+src/common.c:97:23: missed: statement clobbers memory: val_53 = exp (_12);
+src/common.c:94:30: missed: couldn't vectorize loop
+src/common.c:97:23: missed: statement clobbers memory: val_53 = exp (_12);
+src/common.c:103:23: optimized: loop with 2 iterations completely unrolled (header execution count 1595134)
+src/common.c:85:25: missed: statement clobbers memory: K_44 = malloc (_4);
+src/common.c:97:23: missed: statement clobbers memory: val_53 = exp (_12);
+src/common.c:83:8: missed: statement clobbers memory: __builtin_GOMP_parallel (build_kernel._loopfn.0, &.paral_data_store.35, 4, 0);
+src/common.c:87:9: missed: statement clobbers memory: perror ("malloc kernel");
+src/common.c:88:9: missed: statement clobbers memory: exit (1);
+src/common.c:112:26: optimized: loop vectorized using 16 byte vectors
+src/common.c:112:26: optimized: loop with 14 iterations completely unrolled (header execution count 19408839)
+src/common.c:104:33: optimized: loop vectorized using 16 byte vectors
+src/common.c:103:23: optimized: loop with 2 iterations completely unrolled (header execution count 8055211)

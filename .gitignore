@@ -1,0 +1,7 @@
+build/
+output/
+gmon.out
+reports/profiling/gmon.out
+__pycache__/
+*.pyc
+*.o
