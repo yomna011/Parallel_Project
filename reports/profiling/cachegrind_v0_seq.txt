@@ -1,7 +1,23 @@
-==2086== Cachegrind, a high-precision tracing profiler
-==2086== Copyright (C) 2002-2017, and GNU GPL'd, by Nicholas Nethercote et al.
-==2086== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
-==2086== Command: ./build/v0_seq images/img_06_2048_synth.pgm /tmp/out_cg.pgm 7 gauss
-==2086== 
-==2086== 
-==2086== I refs:        1,956,310,334
+==14054== Cachegrind, a high-precision tracing profiler
+==14054== Copyright (C) 2002-2017, and GNU GPL'd, by Nicholas Nethercote et al.
+==14054== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==14054== Command: ./build/v0_seq images/img_06_2048_synth.pgm /tmp/cg_test.pgm 7 gauss
+==14054== 
+--14054-- warning: L3 cache found, using its data for the LL simulation.
+V0_SEQ,1,6.186054
+==14054== 
+==14054== I refs:        1,751,991,920
+==14054== I1  misses:            1,784
+==14054== LLi misses:            1,730
+==14054== I1  miss rate:          0.00%
+==14054== LLi miss rate:          0.00%
+==14054== 
+==14054== D refs:          471,531,722  (438,017,807 rd   + 33,513,915 wr)
+==14054== D1  misses:          264,229  (    132,788 rd   +    131,441 wr)
+==14054== LLd misses:          132,846  (     66,824 rd   +     66,022 wr)
+==14054== D1  miss rate:           0.1% (        0.0%     +        0.4%  )
+==14054== LLd miss rate:           0.0% (        0.0%     +        0.2%  )
+==14054== 
+==14054== LL refs:             266,013  (    134,572 rd   +    131,441 wr)
+==14054== LL misses:           134,576  (     68,554 rd   +     66,022 wr)
+==14054== LL miss rate:            0.0% (        0.0%     +        0.2%  )
